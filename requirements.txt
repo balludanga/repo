@@ -1,0 +1,4 @@
+APScheduler
+
+# PDF extraction for ingestion
+PyPDF2
