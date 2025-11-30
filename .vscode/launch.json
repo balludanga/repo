@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Backend (uvicorn)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/backend/start-backend.sh",
+      "cwd": "${workspaceFolder}/backend"
+    }
+  ]
+}

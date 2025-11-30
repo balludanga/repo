@@ -1,0 +1,19 @@
+fastapi==0.99.1
+uvicorn[standard]==0.22.0
+python-dotenv==1.0.0
+openai==1.10.0
+pydantic==1.10.11
+# Pinned to working set discovered during debugging
+numpy<2
+huggingface_hub==0.16.4
+sentence-transformers==3.0.1
+transformers==4.35.2
+tokenizers==0.15.2
+faiss-cpu==1.7.4
+google-auth==2.24.0
+requests==2.31.0
+feedparser==6.0.10
+beautifulsoup4==4.12.2
+apscheduler==3.10.1
+python-dateutil==2.8.2
+newspaper3k==0.2.8

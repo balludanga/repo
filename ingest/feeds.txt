@@ -1,0 +1,4 @@
+# Add RSS feed URLs here, one per line. Lines starting with # are ignored.
+https://www.thehindu.com/news/national/feeder/default.rss
+https://rss.ndtv.com/rss-categories.aspx?id=104
+https://timesofindia.indiatimes.com/rssfeedstopstories.cms
